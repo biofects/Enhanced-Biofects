@@ -1,6 +1,13 @@
 Enhanced-Biofects:
   card-mod-theme: Enhanced-Biofects
 
+  ### Modes ###
+  # Without "modes" Home Assistant treats a theme as light: hass.themes.darkMode is false and Dark cannot be chosen
+  # in Browser settings, so components that follow it (for example the Spook panel) draw their light palette.
+  modes:
+    dark:
+      color-scheme: "dark"
+
   ### Backdrop for Dialog ###
   dialog-backdrop-filter: blur(8px)
   iron-overlay-backdrop-opacity: 1

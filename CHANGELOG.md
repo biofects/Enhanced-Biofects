@@ -2,6 +2,13 @@
 
 All notable changes to Enhanced Biofects are documented here.
 
+## Unreleased
+
+### Fixed
+
+- Declared the dark mode (`modes: dark`), so Home Assistant reports the theme as dark and Dark can be selected in
+  Browser settings. Components that follow `darkMode`, such as the Spook panel, no longer draw their light palette.
+
 ## V1.1.4 - 2026-08-23
 
 ### Fixed
