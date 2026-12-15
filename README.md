@@ -174,9 +174,11 @@ If you encounter bugs or have feature requests, feel free to [open an issue](htt
 
 ---
 
-## Thanks
-Special thanks to [pallemannen](https://github.com/pallemannen) for the helpful
-feedback and support in improving the theme.
+## Contributors
+
+Thanks to [Patrik Bodin (@pallemannen)](https://github.com/pallemannen) for his
+feedback on the theme and for [declaring dark mode in PR #15](https://github.com/biofects/Enhanced-Biofects/pull/15).
+This lets panels such as Spook use their dark palette when the theme is active.
 
 ---
 
